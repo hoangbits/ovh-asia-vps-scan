@@ -1,0 +1,13 @@
+ curl 'https://ca.api.ovh.com/1.0/vps/order/rule/datacenter?ovhSubsidiary=ASIA&os=Ubuntu+25.04&planCode=vps-2025-model1' \
+        -H 'accept: */*' \
+        -H 'accept-language: en-US,en;q=0.9' \
+        -H 'origin: https://www.ovhcloud.com' \
+        -H 'priority: u=1, i' \
+        -H 'referer: https://www.ovhcloud.com/' \
+        -H 'sec-ch-ua: "Microsoft Edge";v="141", "Not?A_Brand";v="8", "Chromium";v="141"' \
+        -H 'sec-ch-ua-mobile: ?0' \
+        -H 'sec-ch-ua-platform: "macOS"' \
+        -H 'sec-fetch-dest: empty' \
+        -H 'sec-fetch-mode: cors' \
+        -H 'sec-fetch-site: cross-site' \
+        -H 'user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0'

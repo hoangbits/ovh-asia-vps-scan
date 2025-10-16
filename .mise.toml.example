@@ -1,0 +1,10 @@
+[env]
+# OVH config
+OVH_API_URL = ""
+DATACENTER_CODE = "ap-southeast-sgp"
+TARGET_STATUS = "available"
+CHECK_INTERVAL = "30m"
+
+# Telegram bot credentials
+TELEGRAM_BOT_TOKEN = ""
+TELEGRAM_CHAT_ID = ""
